@@ -1,0 +1,27 @@
+# Dataset (git clone in the notebook / scripts/download_data.sh)
+data/
+
+# Training artifacts, logs, local prediction zips (~reproduced by Run all / run_train.py)
+outputs/
+ckpt/
+checkpoints/
+*.zip
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.log
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

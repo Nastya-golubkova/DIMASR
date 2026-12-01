@@ -1,0 +1,11 @@
+torch
+transformers
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+tqdm
+numpy>=1.24,<2
+scipy>=1.11,<1.14
+seaborn
